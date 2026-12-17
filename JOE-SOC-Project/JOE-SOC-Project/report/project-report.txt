@@ -1,0 +1,49 @@
+PROJECT TITLE:
+IDS/IPS Evasion and Snort Signature-Based Detection
+
+STUDENT:
+Joel Abraham
+
+PROJECT DOMAIN:
+Cybersecurity / Network Security / SOC
+
+1. INTRODUCTION
+This project implements a Network Intrusion Detection System
+using Snort 3 to monitor network traffic and identify
+suspicious activities.
+
+2. OBJECTIVE
+- Detect ICMP traffic.
+- Identify TCP SYN scan activity.
+- Detect SSH connection attempts.
+- Generate and preserve security alerts.
+
+3. LAB ENVIRONMENT
+Host OS: Windows
+Virtualization: Oracle VirtualBox
+Attacker/Test VM: Kali Linux
+IDS VM: Ubuntu 24.04
+IDS Engine: Snort 3.13.3
+Network: SNORT-LAB (Internal Network)
+
+Kali IP: 192.168.100.10
+Ubuntu IP: 192.168.100.20
+
+4. CUSTOM DETECTION RULES
+SID 1000001: ICMP Ping Detection
+SID 1000002: TCP SYN Scan Detection
+SID 1000003: SSH Connection Attempt Detection
+
+5. TEST RESULTS
+ICMP test: Successful
+TCP SYN scan test: Successful
+SSH attempt test: Successful
+Total recorded alerts: 14
+
+6. EVIDENCE
+evidence/final-alerts.txt
+
+7. CONCLUSION
+The project successfully demonstrates how Snort 3 can
+monitor network traffic and identify suspicious network
+activities through custom detection signatures.

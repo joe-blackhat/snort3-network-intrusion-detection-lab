@@ -1,0 +1,232 @@
+Script started on 2026-12-17 17:02:00+05:30 [COMMAND="sudo snort -i enp0s8 --daq afpacket -c /usr/local/etc/snort/snort.lua -R /usr/local/etc/snort/rules/local.rules -A alert_fast -k none" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="77" LINES="25"]
+[sudo: authenticate] Password: * *******       
+--------------------------------------------------
+o")~   Snort++ 3.13.3.0
+--------------------------------------------------
+Loading /usr/local/etc/snort/snort.lua:
+Loading snort_defaults.lua:
+Finished snort_defaults.lua:
+	references
+	classifications
+	ips
+	binder
+	wizard
+	appid
+	dce_http_proxy
+	file_policy
+	file_inspect
+	gtp_inspect
+	http_inspect
+	ftp_data
+	ftp_client
+	ftp_server
+	smtp
+	port_scan
+	back_orifice
+	dns
+	netflow
+	normalizer
+	rpc_decode
+	sip
+	socks
+	ssh
+	ssl
+	cip
+	mms
+	opcua
+	active
+	daq
+	decode
+	host_cache
+	hosts
+	packets
+	process
+	search_engine
+	http2_inspect
+	dce_http_server
+	js_norm
+	stream_ip
+	stream_icmp
+	stream_udp
+	stream_user
+	stream_file
+	dce_udp
+	dce_tcp
+	dce_smb
+	s7commplus
+	modbus
+	iec104
+	dnp3
+	telnet
+	pop
+	imap
+	arp_spoof
+	stream_tcp
+	stream
+	output
+	network
+	alerts
+	host_tracker
+Finished /usr/local/etc/snort/snort.lua:
+Loading file_inspect.rules_file:
+Loading file_magic.rules:
+Finished file_magic.rules:
+Finished file_inspect.rules_file:
+Loading rule args:
+Loading /usr/local/etc/snort/rules/local.rules:
+Finished /usr/local/etc/snort/rules/local.rules:
+Finished rule args:
+--------------------------------------------------
+ips policies rule stats
+              id  loaded  shared enabled    file
+               1     222       0     222    /usr/local/etc/snort/snort.lua
+--------------------------------------------------
+rule counts
+       total rules loaded: 222
+               text rules: 222
+            option chains: 222
+            chain headers: 4
+--------------------------------------------------
+port rule counts
+             tcp     udp    icmp      ip
+     any       1       0       1       0
+     dst       1       0       0       0
+   total       2       0       1       0
+--------------------------------------------------
+service rule counts          to-srv  to-cli
+                  file_id:      219     219
+                    total:      219     219
+--------------------------------------------------
+fast pattern groups
+                to_server: 1
+                to_client: 1
+--------------------------------------------------
+search engine (ac_bnfa)
+                instances: 2
+                 patterns: 438
+            pattern chars: 2602
+               num states: 1832
+         num match states: 392
+             memory scale: KB
+             total memory: 71.2812
+           pattern memory: 19.6484
+        match list memory: 28.4375
+        transition memory: 22.9453
+appid: MaxRss diff: 3072
+appid: patterns loaded: 300
+--------------------------------------------------
+afpacket DAQ configured to passive.
+Commencing packet processing
+Retry queue interval is: 200 ms
+++ [0] enp0s8
+12/17-17:02:20.645545 [**] [1:1000001:1] "JOE GPS LAB - ICMP Ping Detected" [**] [Priority: 0] {ICMP} 192.168.100.10 -> 192.168.100.20
+12/17-17:02:21.673460 [**] [1:1000001:1] "JOE GPS LAB - ICMP Ping Detected" [**] [Priority: 0] {ICMP} 192.168.100.10 -> 192.168.100.20
+12/17-17:02:22.674013 [**] [1:1000001:1] "JOE GPS LAB - ICMP Ping Detected" [**] [Priority: 0] {ICMP} 192.168.100.10 -> 192.168.100.20
+12/17-17:02:23.689299 [**] [1:1000001:1] "JOE GPS LAB - ICMP Ping Detected" [**] [Priority: 0] {ICMP} 192.168.100.10 -> 192.168.100.20
+12/17-17:02:24.713451 [**] [1:1000001:1] "JOE GPS LAB - ICMP Ping Detected" [**] [Priority: 0] {ICMP} 192.168.100.10 -> 192.168.100.20
+12/17-17:02:34.914628 [**] [1:1000003:1] "JOE GPS LAB - SSH Connection Attempt" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:22
+12/17-17:02:34.914631 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:30
+12/17-17:02:34.915238 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:28
+12/17-17:02:34.915241 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:24
+12/17-17:02:34.915419 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:27
+12/17-17:02:34.915420 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:29
+12/17-17:02:34.916505 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:46913 -> 192.168.100.20:20
+12/17-17:02:43.694710 [**] [1:1000003:1] "JOE GPS LAB - SSH Connection Attempt" [**] [Priority: 0] {TCP} 192.168.100.10:42463 -> 192.168.100.20:22
+12/17-17:02:43.694710 [**] [1:1000002:1] "JOE GPS LAB - TCP SYN Scan Detected" [**] [Priority: 0] {TCP} 192.168.100.10:42463 -> 192.168.100.20:22
+^C** caught int signal
+== stopping
+-- [0] enp0s8
+--------------------------------------------------
+Packet Statistics
+--------------------------------------------------
+daq
+                 received: 42
+                 analyzed: 42
+                    allow: 42
+                     idle: 37
+                 rx_bytes: 2756
+--------------------------------------------------
+codec
+                    total: 42          	(100.000%)
+                      arp: 8           	( 19.048%)
+                      eth: 42          	(100.000%)
+                    icmp4: 10          	( 23.810%)
+                     ipv4: 34          	( 80.952%)
+                      tcp: 24          	( 57.143%)
+--------------------------------------------------
+Module Statistics
+--------------------------------------------------
+appid
+                  packets: 34
+        processed_packets: 34
+           total_sessions: 13
+--------------------------------------------------
+arp_spoof
+                  packets: 8
+--------------------------------------------------
+binder
+              raw_packets: 8
+                new_flows: 13
+                 inspects: 21
+--------------------------------------------------
+detection
+                 analyzed: 42
+               hard_evals: 36
+                   alerts: 14
+             total_alerts: 14
+                   logged: 14
+--------------------------------------------------
+ips_actions
+                    alert: 14
+--------------------------------------------------
+port_scan
+                  packets: 34
+                 trackers: 4
+--------------------------------------------------
+search_engine
+     non_qualified_events: 22
+         qualified_events: 14
+--------------------------------------------------
+stream
+                    flows: 13
+             total_prunes: 12
+             flows_closed: 12
+    released_max_flow_mem: 2671
+  released_total_flow_mem: 33715
+--------------------------------------------------
+stream_icmp
+                 sessions: 1
+                      max: 1
+                  created: 1
+                 released: 1
+--------------------------------------------------
+stream_tcp
+                 sessions: 12
+                      max: 12
+                  created: 12
+                 released: 12
+             instantiated: 12
+                   setups: 12
+             syn_trackers: 12
+                     syns: 12
+                     rsts: 12
+              rsts_ack_ok: 12
+--------------------------------------------------
+Appid Statistics
+--------------------------------------------------
+detected apps and services
+              Application: Services   Clients    Users      Payloads   Misc       Referred  
+                  unknown: 1          0          0          0          0          0         
+--------------------------------------------------
+Summary Statistics
+--------------------------------------------------
+process
+                  signals: 1
+--------------------------------------------------
+timing
+                  runtime: 00:00:41
+                  seconds: 41.029158
+                 pkts/sec: 1
+o")~   Snort exiting
+
+Script done on 2026-12-17 17:02:49+05:30 [COMMAND_EXIT_CODE="0"]
